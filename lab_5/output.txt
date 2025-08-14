@@ -1,0 +1,1170 @@
+Company: ['Apple' 'HP' 'Acer' 'Asus' 'Dell' 'Lenovo' 'Chuwi' 'MSI' 'Microsoft'
+ 'Toshiba' 'Huawei' 'Xiaomi' 'Vero' 'Razer' 'Mediacom' 'Samsung' 'Google'
+ 'Fujitsu' 'LG']
+0: Apple
+1: HP
+2: Acer
+3: Asus
+4: Dell
+5: Lenovo
+6: Chuwi
+7: MSI
+8: Microsoft
+9: Toshiba
+10: Huawei
+11: Xiaomi
+12: Vero
+13: Razer
+14: Mediacom
+15: Samsung
+16: Google
+17: Fujitsu
+18: LG
+Product: ['MacBook Pro' 'Macbook Air' '250 G6' 'Aspire 3' 'ZenBook UX430UN'
+ 'Swift 3' 'Inspiron 3567' 'MacBook 12"' 'IdeaPad 320-15IKB' 'XPS 13'
+ 'Vivobook E200HA' 'Legion Y520-15IKBN' '255 G6' 'Inspiron 5379'
+ '15-BS101nv (i7-8550U/8GB/256GB/FHD/W10)' 'MacBook Air' 'Inspiron 5570'
+ 'Latitude 5590' 'ProBook 470' 'LapBook 15.6"'
+ 'E402WA-GA010T (E2-6110/2GB/32GB/W10)'
+ '17-ak001nv (A6-9220/4GB/500GB/Radeon' 'IdeaPad 120S-14IAP'
+ 'Inspiron 5770' 'ProBook 450' 'X540UA-DM186 (i3-6006U/4GB/1TB/FHD/Linux)'
+ 'Inspiron 7577' 'X542UQ-GO005 (i5-7200U/8GB/1TB/GeForce'
+ 'Aspire A515-51G' 'Inspiron 7773' 'IdeaPad 320-15ISK' 'Rog Strix'
+ 'X751NV-TY001T (N4200/4GB/1TB/GeForce' 'Yoga Book' 'ProBook 430'
+ 'Inspiron 3576' '15-bs002nv (i3-6006U/4GB/128GB/FHD/W10)' 'VivoBook Max'
+ 'GS73VR 7RG' 'X541UA-DM1897 (i3-6006U/4GB/256GB/FHD/Linux)' 'Vostro 5471'
+ 'IdeaPad 520S-14IKB' 'UX410UA-GV350T (i5-8250U/8GB/256GB/FHD/W10)'
+ 'ZenBook Pro' 'Stream 14-AX040wm' 'V310-15ISK (i5-7200U/4GB/1TB/FHD/W10)'
+ 'FX753VE-GC093 (i7-7700HQ/12GB/1TB/GeForce' 'Surface Laptop'
+ 'Inspiron 5370' 'GL72M 7RDX' 'Aspire E5-475'
+ 'FX503VD-E4022T (i7-7700HQ/8GB/1TB/GeForce' 'IdeaPad 320-15IKBN'
+ 'Aspire A515-51G-32MX' 'ProBook 440' 'IdeaPad 320-15AST'
+ 'Pavilion 15-CK000nv' 'FX503VM-E4007T (i7-7700HQ/16GB/1TB'
+ 'FX550IK-DM018T (FX-9830P/8GB/1TB/Radeon' 'Aspire 5' 'Probook 430'
+ 'Zenbook UX430UA' 'Spin 5' 'X541UV-DM1439T (i3-7100U/6GB/256GB/GeForce'
+ 'Omen 15-ce007nv' '15-bs017nv (i7-7500U/8GB/256GB/Radeon'
+ '15-bw000nv (E2-9000e/4GB/500GB/Radeon' 'Envy 13-ad009n'
+ 'Pavilion 14-BK001nv' 'Ideapad 310-15ISK'
+ 'UX430UQ-GV209R (i7-7500U/8GB/256GB/GeForce' 'GP62M 7REX' 'Thinkpad T470'
+ 'VivoBook S15' 'ThinkPad Yoga' 'Probook 440' 'Spectre x360'
+ 'Inspiron 7570' 'X705UV-BX074T (i3-6006U/4GB/1TB/GeForce' 'Spin 3'
+ 'GS63VR 7RG' 'Probook 470' 'E402WA-GA007T (E2-6110/4GB/64GB/W10'
+ 'Inspiron 5567' 'Aspire A515-51G-37JS'
+ '15-BS078nr (i7-7500U/8GB/1TB/W10)' 'V110-15IAP (N3350/4GB/1TB/No'
+ 'FX753VD-GC086T (i5-7300HQ/8GB/1TB' 'Envy 13-AD007nv' 'ThinkPad E480'
+ 'Satellite Pro' 'ZenBook UX430UA' 'EliteBook Folio'
+ 'X541NA (N3350/4GB/1TB/FHD/W10)' 'GE72MVR 7RG' 'Aspire A315-51'
+ 'Inspiron 5577' 'Inspiron 7567' 'V110-15IKB (i5-7200U/4GB/128GB/W10)'
+ 'GE73VR 7RE' 'EliteBook 840' '15-BS103nv (i5-8250U/6GB/256GB/Radeon'
+ 'Yoga 520-14IKB' 'ZenBook Flip' 'Inspiron 5579'
+ 'X555BP-XX180T (A9-9420/4GB/1TB/Radeon' 'Aspire A517-51G'
+ 'Aspire A315-31' 'GE63VR 7RE' 'MateBook X'
+ '17-bs001nv (i5-7200U/6GB/2TB/Radeon' 'GT80S 6QF-074US'
+ 'V310-15IKB (i5-7200U/8GB/1TB' 'Yoga 920-13IKB' 'Mi Notebook' 'XPS 15'
+ 'Swift 7' 'Thinkpad Yoga' 'K147 (N3350/4GB/32GB/FHD/W10)'
+ 'IdeaPad 320-17IKBR' 'Blade Pro' 'Omen 17-W295'
+ 'V110-15ISK (i5-6200U/4GB/128GB/W10)' 'Aspire E5-576G'
+ 'Legion Y720-15IKB' 'Precision 7520' 'Aspire 7' 'ROG GL703VD-GC028T'
+ '15-bs018nq (i3-6006U/4GB/500GB/FHD/No' 'IdeaPad 320-17IKB'
+ 'Latitude 5490' 'Portege Z30-C-16L' 'Alienware 17'
+ 'Vivobook X541UV-DM1217T' 'K756UX-T4340T (i5-7200U/8GB/500GB' 'ZBook 15u'
+ 'Pro P2540UA-XO0198T' '15-rb013nv (E2-9000e/4GB/500GB/W10)' 'Vostro 5468'
+ 'Aspire R7' 'X555QG-DM242T (A10-9620P/4GB/1TB' 'ROG G703VI-E5062T'
+ 'Nitro AN515-51' 'VivoBook Pro' 'F756UX-T4201D (i7-7500U/8GB/128GB'
+ 'Yoga 910-13IKB' '15-bs015dx (i5-7200U/8GB/1TB/W10)' 'Rog G701VIK-BA060T'
+ 'ROG G752VSK-GC493T' 'X505BP-BR019T (A9-9420/4GB/1TB/Radeon'
+ 'Vostro 5370' '15-BW094nd (A6-9220/8GB/128GB/W10)' 'Envy 17-U275cl'
+ 'GT73EVR 7RE' 'Yoga 720-15IKB' 'Vostro 3568'
+ 'V330-15IKB (i7-8550U/8GB/256GB/FHD/W10)' 'ThinkPad X1'
+ 'IdeaPad 320-17ISK' 'Ideapad 320-15IKBN'
+ 'SP315-51 (i7-7500U/12GB/1TB/FHD/W10)' 'Thinkpad T570'
+ 'Chromebook C910-C2ST' 'FX753VD-GC071T (i7-7700HQ/8GB/1TB/GeForce'
+ '17-BS037cl (i3-6006U/8GB/1TB/W10)'
+ 'V330-15IKB (i5-8250U/8GB/256GB/FHD/W10)' 'Aspire A715-71G'
+ 'Precision 7720' 'IdeaPad 310-15ABR' 'ZenBook UX530UQ-PRO' 'VivoBook S14'
+ 'Rog GL702VS-GC095T' 'GL553VE-FY082T (i7-7700HQ/8GB/1TB'
+ 'IdeaPad 320-15IAP' 'EliteBook x360' 'IdeaPad 720S-13IKB' 'GE63VR 7RF'
+ 'ES1-523-84K7 (A8-7410/8GB/256GB/FHD/W10)' 'VivoBook Flip' 'ThinkPad 13'
+ 'ProBook 640' 'TravelMate B' 'Elitebook 840' 'ZenBook UX410UA-GV183T'
+ 'Aspire E5-575' 'Elitebook 820' 'GL72M 7REX'
+ 'UX510UX-CN269T (i7-7500U/8GB/256GB'
+ 'V310-15ISK (i3-6006U/4GB/1TB/FHD/W10)'
+ 'FX553VD-FY647T (i7-7700HQ/8GB/256GB/GeForce' 'Elitebook 850'
+ 'X541NA (N3350/4GB/1TB/Linux)' 'Inspiron 3552' 'IdeaPad 320-15ABR'
+ 'Stream 14-AX001nv' 'GP72MVR 7RFX' 'Zbook 15' 'Tecra A50-C-21G'
+ 'Latitude 7480' 'Zenbook UX410UA-GV027T' '15-AY023na (N3710/8GB/2TB/W10)'
+ 'Elitebook 1040' 'IdeaPad 110-17ACL'
+ '15-bw003nv (A9-Series-9420/4GB/256GB/FHD/W10)' 'Yoga 11e'
+ 'VivoBook E403NA' 'Omen 17-w212nv'
+ 'V310-15ISK (i3-6006U/4GB/128GB/FHD/No' 'ROG Strix' 'IdeaPad 720S-14IKB'
+ 'Zenbook Flip' 'Thinkpad X1' 'Ideapad 510S-13IKB' 'Precision 3510'
+ 'Precision 5520' 'Rog GL753VD-GC042T' 'Rog GL753VE-GC070T'
+ 'Leopard GP72M' '15-BW004nv (A9-9420/4GB/256GB/Radeon' 'ThinkPad E580'
+ 'ThinkPad L470' 'Precision M5520' 'FX753VD-GC461T (i7-7700HQ/16GB/1TB'
+ 'GE73VR 7RF' 'Zenbook 3' 'Portege Z30-C-16P' 'Lenovo IdeaPad'
+ 'ThinkPad P51' 'Thinkpad T470p' '15-BS028nv (i3-6006U/4GB/1TB/Radeon'
+ 'Latitude 3380' 'EliteBook 1040' 'LapBook 12.3' 'ProBook 650'
+ 'X542UQ-DM117 (i3-7100U/8GB/1TB/GeForce' 'Latitude 5480' 'Omen 17-w207nv'
+ 'FlexBook Edge' 'Chromebook 3' 'Thinkpad 13' 'IdeaPad 320s-14IKB'
+ 'Thinkpad P51' '15-ra044nv (N3060/4GB/500GB/W10)' 'Pixelbook (Core'
+ 'ThinkPad T470s' 'ThinkPad X270' 'Omen 15-AX205na' 'Aspire ES1-572'
+ 'Precision 3520' 'GV62 7RD-1686NL' '15-bs024nv (i5-7200U/8GB/128GB/W10)'
+ 'ThinkPad T470' 'Inspiron 3168' '17-BS092ND (i3-6006U/8GB/256GB/W10)'
+ 'Pro P2540UA-AB51' 'IdeaPad 510s-14IKB'
+ 'X541NA-PD1003Y (N4200/4GB/500GB/W10)' 'Omen 17-an006nv' 'Thinkpad T460s'
+ 'Latitude 7390' 'Latitude E5470' 'Portege X30-D-10J' 'Lapbook 15,6'
+ 'ThinkPad E570' 'Thinkpad X270' 'Zenbook UX390UA' 'Thinkpad E570'
+ 'Portege X30-D-10L' 'Rog G752VL-UH71T' 'Thinkpad X260'
+ 'Ideapad 520-15IKBR' 'ThinkPad L570' 'VivoBook E201NA'
+ '15-BS026nv (i5-7200U/8GB/256GB/Radeon' 'IdeaPad 320-14IAP'
+ 'Chromebook N23' 'ZenBook UX510UX-CN211T' 'Aspire A515-51G-59QF'
+ 'Envy 13-AB002nv' 'Vostro 5568' 'VivoBook E12'
+ '15-bs190od (i5-8250U/4GB/1TB/W10)' 'ROG Zephyrus' 'Probook 450'
+ 'FX753VE-GC155T (i7-7700HQ/16GB/1TB' 'Spectre X360' 'Latitude 5580'
+ 'Zenbook UX510UW-FI095T' 'SmartBook Edge' 'Omen 15-ce006nv'
+ 'Thinkpad E470' 'Envy 13-AB020nr' 'VivoBook X540YA-XX519T'
+ 'ThinkPad E470' 'V310-15ISK (i5-6200U/4GB/1TB/FHD/No' 'ThinkPad T570'
+ '17-X047na (i3-6006U/8GB/1TB/W10)' 'A541NA-GO342 (N3350/4GB/500GB/Linux)'
+ 'SmartBook 130' '15-bw007nv (A10-9620P/6GB/128GB/Radeon' 'Spin SP111-31'
+ 'V330-15IKB (i3-7130U/4GB/128GB/FHD/W10)' 'EliteBook 1030' 'Thinkpad P71'
+ 'FX553VD-DM627T (i5-7300HQ/8GB/1TB' 'Lifebook A557' 'ZBook 17'
+ '14-am079na (N3710/8GB/2TB/W10)' '15-cd005nv (A9-9420/6GB/256GB/Radeon'
+ 'V330-15IKB (i5-8250U/4GB/500GB/FHD/W10)' 'SmartBook 141'
+ 'Tecra X40-D-10H' 'IdeaPad Y910-17ISK' 'GT73VR Titan' 'Chromebook 11'
+ 'GT80S 6QE' 'Omen 17-AN010nv' 'Ideapad 320-15IKBR'
+ 'TP501UA-CJ131T (i5-7200U/8GB/1TB/W10)' 'Inspiron 3179'
+ 'Notebook Odyssey' 'V320-17ISK (i3-6006U/4GB/500GB/FHD/No'
+ 'IdeaPad 110-15ISK' 'Latitude 5289' 'EliteBook 850' 'Aspire 1'
+ 'Laptop MSI' 'GS63VR 7RF' 'Tecra Z50-C-144' 'IdeaPad 310-15IKB'
+ 'Swift SF114-31-P5HY' 'Inspiron 7559' 'FX753VD-GC007T (i7-7700HQ/8GB/1TB'
+ 'GT62VR 7RE' 'CB5-132T-C9KK (N3160/4GB/32GB/Chrome' 'LifeBook A557'
+ 'SmartBook 140' 'Q304UA-BHI5T11 (i5-7200U/6GB/1TB/FHD/W10)' 'ZenBook 3'
+ 'V330-15IKB (i5-8250U/4GB/256GB/FHD/W10)' 'Ideapad 320-15ISK'
+ 'X541NA-GO414T (N3350/8GB/1TB/W10)' 'IdeaPad 100S-14IBR'
+ '17-AK091ND (A9-9420/8GB/1TB/W10)' 'ROG GL553VE-FY022' 'Extensa EX2540'
+ 'Portege Z30-C-16J' 'ROG G701VI'
+ 'A715-71G-59DH (i5-7300HQ/8GB/1TB/GeForce' 'GL62M 7REX' 'Tecra A50-D-11M'
+ 'IdeaPad Y700-15ISK' 'Latitude E7470' 'Ideapad 320-15IAP'
+ '15-ay047nv (i3-6006U/6GB/1TB/Radeon' 'GP72VR Leopard' 'Latitude 3580'
+ '15-bs012nv (i7-7500U/8GB/1TB/Radeon' 'Tecra Z50-D-10E'
+ 'V310-15ISK (i5-7200U/8GB/1TB' 'Yoga 720-13IKB' 'Pavilion X360'
+ 'GP62 7RDX' 'Chromebook X360' 'Gram 15Z975' 'Aspire VX5-591G' 'GV62M 7RD'
+ 'L502NA-GO052T (N3350/4GB/128GB/W10)' 'Alienware 15' '17-bs000nv I3'
+ 'Yoga 730' '17-Y002nv (A10-9600P/6GB/2TB/Radeon'
+ 'V110-15ISK (3855U/4GB/500GB/W10)' 'Chromebook 14' 'IdeaPad 520s-14IKB'
+ 'TravelMate B117-M' 'Chromebook Flip' 'Portege Z30T-C-133'
+ '15-bs011nv (i7-7500U/4GB/500GB/Radeon'
+ 'V310-15IKB (i5-7200U/4GB/1TB/FHD/W10)'
+ 'V310-15ISK (i3-6006U/4GB/500GB/No' 'ThinkPad P51s' 'Thinkpad T460p'
+ '17-ak002nv (A10-9620P/6GB/2TB/Radeon'
+ '110-15ACL (A6-7310/4GB/500GB/W10)' 'Smartbook 142'
+ 'V310-15IKB (i5-7200U/4GB/1TB/No' 'Inspiron 5378'
+ '15-BW037na (A9-9420/4GB/1TB/Radeon' 'Predator 17'
+ '15-BW091ND (A9-9420/6GB/1TB' 'Extensa EX2540-58KR'
+ 'V310-15IKB (i7-7500U/4GB/1TB/FHD/W10)' 'ZBook 15' 'Inspiron 7560'
+ 'Tecra X40-D-10G' 'Flex 5' 'Thinkpad P51s' 'Notebook 9' 'Zbook 17'
+ 'N23 (N3060/4GB/128GB/W10)' 'X550VX-XX015D (i5-6300HQ/4GB/1TB/GeForce'
+ 'Thinkpad T460' 'Pro P2540UA-XO0192R' 'Yoga 900-13ISK'
+ '15-cb003na (i5-7300HQ/8GB/1TB' 'Latitude 7280' 'Zenbook UX330UA-AH5Q'
+ 'TravelMate P238-M' 'X751NV-TY001 (N4200/4GB/1TB/GeForce'
+ 'Tecra A40-C-1E5' 'EliteBook 820'
+ 'Q524UQ-BHI7T15 (i7-7500U/12GB/2TB/GeForce' 'Thinkpad P50' 'Vivobook Max'
+ 'Rog G752VS-BA171T' 'Tecra Z40-C-161' 'IdeaPad 110-15IBR' 'GS43VR 7RE'
+ 'GL62M (i5-7300HQ/8GB/1TB' 'Predator G9-793'
+ 'FX502VM-DM560T (i7-7700HQ/8GB/1TB' 'K146 (N3350/4GB/32GB/W10)'
+ 'Yoga 510-15IKB' 'R417NA-RS01 (N3350/4GB/32GB/W10)' 'Pro P2540UA-XS51'
+ 'Latitude 3180' '15-ba043na (A12-9700P/8GB/2TB/W10)' 'Omen 17-an012dx'
+ 'Thinkpad T470s' 'Blade Stealth' 'Latitude 3480'
+ 'V110-15ISK (i3-6006U/4GB/500GB/W10)' 'Tecra X40-D-10Z' 'GL62M 7RD'
+ 'Rog GL702VS-BA023T' 'N42-20 Chromebook'
+ 'R558UA-DM966T (i5-7200U/8GB/128GB/FHD/W10)' 'Rog GL702VM-GC017T'
+ 'ZenBook UX310UQ-GL026T' 'Rog GL502VM-DS74' 'Inspiron 5767'
+ 'ThinkPad T470p' 'K556UR-DM621T (i7-7500U/8GB/256GB/GeForce'
+ 'X541NA (N4200/4GB/1TB/W10)' 'Inspiron 5368' 'Portege X30-D-10X'
+ 'Portégé Z30-C-188' 'TMX349-G2-M-50FS (i5-7200U/8GB/256GB/FHD/W10)'
+ 'Tecra A50-D-11D' 'X541NA-GO121 (N4200/4GB/1TB/Linux)' 'Pavilion x360'
+ 'VivoBook L402NA' 'IdeaPad 510-15ISK' 'Rog GL753VD-GC082T'
+ 'Chromebook C731-C78G' 'Probook 640' 'Envy x360' 'GS73VR Stealth'
+ 'Portege X30-D-10V' 'G701VO-IH74K (i7-6820HK/32GB/2x' 'Gram 15Z970'
+ 'Chromebook CB5-571-C1DZ' 'Gram 14Z970' 'Elitebook Folio'
+ 'IdeaPad 510-15IKB' 'GE72VR 6RF' 'Envy 13-AB077cl' 'Tecra Z50-C-140'
+ 'Probook 650' 'Tecra Z40-C-12X' 'GP62M Leopard' 'Omen 17-W006na'
+ 'X751SV-TY001T (N3710/4GB/1TB/GeForce' 'TravelMate P259-G2'
+ 'Tecra A50-C-1ZV' 'Yoga 700-11ISK' 'IdeaPad Y700-15ACZ' 'Insprion 5767'
+ 'ZBook Studio' 'Portege Z30-C-1CW' 'ProBook x360' 'Chromebook C738T-C2EJ'
+ 'Portege Z30-C-16Z' 'Aspire F5-573G-510L' 'Portege X20W-D-10V'
+ 'Tecra A40-C-1DF' 'ThinkPad T460' 'Q534UX-BHI7T19 (i7-7500U/16GB/2TB'
+ '15-bs053od (i7-7500U/6GB/1TB/W10)' 'Rog GL753VE-DS74' 'Inspiron 7579'
+ 'Portege Z30-C-1CV' 'LifeBook A556' 'Tecra A40-C-1KF'
+ '15-bs005nv (i3-6006U/4GB/1TB' 'V110-15IAP (N3350/4GB/128GB/No'
+ 'ThinkPad T560' 'ZenBook UX310UA-FB485T' 'Spectre 13-V111dx'
+ 'Aspire ES1-533' 'Rog GL553VE-DS74' 'Nitro 5' 'ENVY -'
+ 'Portege Z30-C-16H' 'Portege A30-C-1CZ' 'ThinkPad P70' 'Tecra Z40-C-12Z'
+ 'Inspiron 5568' 'Portégé Z30-C-16K' 'Spectre 13-V100nv' 'Latitude E5570'
+ 'Tecra Z40-C-136' 'Yoga 500-15ISK' 'V142 (X5-Z8350/2GB/32GB/W10)'
+ 'Tecra A50-C-218' 'Thinkpad L560' 'GT72S Dominator' 'IdeaPad Y900-17ISK'
+ 'Chromebook C202SA' 'Noteb Pav' 'Inspiron 5578' '250 G5' 'Aspire ES1-523'
+ 'Inspiron 7378' 'GT62VR 6RD' 'Rog G752VL-GC088D' 'GS63VR 6RF'
+ 'ROG G701VO' 'Latitude 3570' 'IdeaPad 300-17ISK' 'Ideapad 700-15ISK'
+ 'GT72VR Dominator' 'V110-15ISK (i5-6200U/4GB/500GB/W10)'
+ 'Yoga 900S-12ISK' 'Chromebook 13' 'Rog GL702VM-GC354T' 'Aspire F5-573G'
+ 'GS70 Stealth' 'G752VY-GC162T (i7-6700HQ/16GB/1TB' 'Latitude E5270'
+ 'Chromebook 15' 'GE72 Apache' '15-bw011nv (A6-9220/4GB/1TB/FHD/W10)'
+ 'Rog GL552VW-CN470T' 'Vostro 3559' 'V110-15ISK (i3-6006U/4GB/128GB/W10)'
+ 'Spectre Pro' 'Portege X30-D-10K' 'Rog GL752VW-T4308T'
+ 'V131 (X5-Z8350/4GB/32GB/FHD/W10)' 'Omen -'
+ '15-bs078cl (i7-7500U/8GB/2TB/W10)' 'ThinkPad P40'
+ 'L403NA-GA013TS (N3350/4GB/32GB/W10)' 'IdeaPad 500-15ISK' 'GP62M 7RDX'
+ 'V110-15ISK (i3-6006U/4GB/1TB/No' '15-BA015wm (E2-7110/4GB/500GB/W10)'
+ 'B51-80 (i5-6200U/8GB/1TB/Radeon' '15-bw002nv (A6-9220/4GB/256GB/Radeon'
+ 'GP72M 7REX' 'ThinkPad T460s' 'B51-80 (i5-6200U/8GB/1008GB/Radeon'
+ 'GS40 Phantom' 'Pavilion 15-cb003nv' 'IdeaPad 310-15ISK' '250 G4'
+ '320-15ISK (i3-6006U/4GB/1TB/GeForce' 'Stream 14-AX000nv' 'PL60 7RD'
+ 'X553SA-XX021T (N3050/4GB/500GB/W10)' 'V110-15ISK (i5-6200U/4GB/500GB/No'
+ 'UX410UA-GV097T (i3-7100U/4GB/256GB/FHD/W10)'
+ 'B51-80 (i7-6500U/4GB/1008GB/FHD/W7)' 'GS60 Ghost' 'Pavilion 15-BC000nv'
+ 'Rog GL552VW-DM201T' 'Chromebook Plus' 'Pavilion Power'
+ 'V110-15ISK (i3-6006U/4GB/1TB/Radeon' 'Rog G752VY-GC229T' 'GS73VR 7RF'
+ 'FX502VM-DM105T (i7-6700HQ/8GB/1TB/GeForce'
+ '15-bs025nv (i5-7200U/8GB/256GB/W10)' 'Aspire E5-774G'
+ 'FX502VM-AS73 (i7-7700HQ/16GB/1TB' 'C740-C9QX (3205U/2GB/32GB/Chrome'
+ 'E5 774G' 'SP714-51 (i7-7Y75/8GB/256GB/FHD/W10)' 'Thinkpad T560'
+ 'GP62MVR 6RF' '15-bw009nv (A12-9720P/6GB/1TB/Radeon' 'Latitude E7270'
+ 'X540SA-RBPDN09 (N3710/4GB/1TB/W10)' 'GL62M 7RDX' 'GE72VR Apache'
+ '15-bs023nv (i3-6006U/4GB/1TB/FHD/W10)' 'GL62 6QF' 'ZenBook UX310UA-WB71'
+ 'Inspiron 7779' 'Rog GL553VE-FY052T' 'Rog GL502VS'
+ 'V510-15IKB (i5-7200U/8GB/256GB/FHD/No' 'ThinkPad L460'
+ 'X541NA-GO020T (N3350/4GB/1TB/W10)' 'Rog G752VT-GC073T'
+ 'B51-80 (i7-6500U/8GB/1008GB/Radeon' 'GE62 Apache' 'Yoga 500-14IBD'
+ 'ZenBook UX305CA-UBM1' 'Aspire ES1-531' 'Pavilion 15-AW003nv'
+ 'Stream 11-Y000na' 'X556UJ-XO044T (i7-6500U/4GB/500GB/GeForce'
+ 'Yoga 500-14ISK' '15-AC110nv (i7-6500U/6GB/1TB/Radeon'
+ 'X553SA-XX031T (N3050/4GB/500GB/W10)']
+0: MacBook Pro
+1: Macbook Air
+2: 250 G6
+3: Aspire 3
+4: ZenBook UX430UN
+5: Swift 3
+6: Inspiron 3567
+7: MacBook 12"
+8: IdeaPad 320-15IKB
+9: XPS 13
+10: Vivobook E200HA
+11: Legion Y520-15IKBN
+12: 255 G6
+13: Inspiron 5379
+14: 15-BS101nv (i7-8550U/8GB/256GB/FHD/W10)
+15: MacBook Air
+16: Inspiron 5570
+17: Latitude 5590
+18: ProBook 470
+19: LapBook 15.6"
+20: E402WA-GA010T (E2-6110/2GB/32GB/W10)
+21: 17-ak001nv (A6-9220/4GB/500GB/Radeon
+22: IdeaPad 120S-14IAP
+23: Inspiron 5770
+24: ProBook 450
+25: X540UA-DM186 (i3-6006U/4GB/1TB/FHD/Linux)
+26: Inspiron 7577
+27: X542UQ-GO005 (i5-7200U/8GB/1TB/GeForce
+28: Aspire A515-51G
+29: Inspiron 7773
+30: IdeaPad 320-15ISK
+31: Rog Strix
+32: X751NV-TY001T (N4200/4GB/1TB/GeForce
+33: Yoga Book
+34: ProBook 430
+35: Inspiron 3576
+36: 15-bs002nv (i3-6006U/4GB/128GB/FHD/W10)
+37: VivoBook Max
+38: GS73VR 7RG
+39: X541UA-DM1897 (i3-6006U/4GB/256GB/FHD/Linux)
+40: Vostro 5471
+41: IdeaPad 520S-14IKB
+42: UX410UA-GV350T (i5-8250U/8GB/256GB/FHD/W10)
+43: ZenBook Pro
+44: Stream 14-AX040wm
+45: V310-15ISK (i5-7200U/4GB/1TB/FHD/W10)
+46: FX753VE-GC093 (i7-7700HQ/12GB/1TB/GeForce
+47: Surface Laptop
+48: Inspiron 5370
+49: GL72M 7RDX
+50: Aspire E5-475
+51: FX503VD-E4022T (i7-7700HQ/8GB/1TB/GeForce
+52: IdeaPad 320-15IKBN
+53: Aspire A515-51G-32MX
+54: ProBook 440
+55: IdeaPad 320-15AST
+56: Pavilion 15-CK000nv
+57: FX503VM-E4007T (i7-7700HQ/16GB/1TB
+58: FX550IK-DM018T (FX-9830P/8GB/1TB/Radeon
+59: Aspire 5
+60: Probook 430
+61: Zenbook UX430UA
+62: Spin 5
+63: X541UV-DM1439T (i3-7100U/6GB/256GB/GeForce
+64: Omen 15-ce007nv
+65: 15-bs017nv (i7-7500U/8GB/256GB/Radeon
+66: 15-bw000nv (E2-9000e/4GB/500GB/Radeon
+67: Envy 13-ad009n
+68: Pavilion 14-BK001nv
+69: Ideapad 310-15ISK
+70: UX430UQ-GV209R (i7-7500U/8GB/256GB/GeForce
+71: GP62M 7REX
+72: Thinkpad T470
+73: VivoBook S15
+74: ThinkPad Yoga
+75: Probook 440
+76: Spectre x360
+77: Inspiron 7570
+78: X705UV-BX074T (i3-6006U/4GB/1TB/GeForce
+79: Spin 3
+80: GS63VR 7RG
+81: Probook 470
+82: E402WA-GA007T (E2-6110/4GB/64GB/W10
+83: Inspiron 5567
+84: Aspire A515-51G-37JS
+85: 15-BS078nr (i7-7500U/8GB/1TB/W10)
+86: V110-15IAP (N3350/4GB/1TB/No
+87: FX753VD-GC086T (i5-7300HQ/8GB/1TB
+88: Envy 13-AD007nv
+89: ThinkPad E480
+90: Satellite Pro
+91: ZenBook UX430UA
+92: EliteBook Folio
+93: X541NA (N3350/4GB/1TB/FHD/W10)
+94: GE72MVR 7RG
+95: Aspire A315-51
+96: Inspiron 5577
+97: Inspiron 7567
+98: V110-15IKB (i5-7200U/4GB/128GB/W10)
+99: GE73VR 7RE
+100: EliteBook 840
+101: 15-BS103nv (i5-8250U/6GB/256GB/Radeon
+102: Yoga 520-14IKB
+103: ZenBook Flip
+104: Inspiron 5579
+105: X555BP-XX180T (A9-9420/4GB/1TB/Radeon
+106: Aspire A517-51G
+107: Aspire A315-31
+108: GE63VR 7RE
+109: MateBook X
+110: 17-bs001nv (i5-7200U/6GB/2TB/Radeon
+111: GT80S 6QF-074US
+112: V310-15IKB (i5-7200U/8GB/1TB
+113: Yoga 920-13IKB
+114: Mi Notebook
+115: XPS 15
+116: Swift 7
+117: Thinkpad Yoga
+118: K147 (N3350/4GB/32GB/FHD/W10)
+119: IdeaPad 320-17IKBR
+120: Blade Pro
+121: Omen 17-W295
+122: V110-15ISK (i5-6200U/4GB/128GB/W10)
+123: Aspire E5-576G
+124: Legion Y720-15IKB
+125: Precision 7520
+126: Aspire 7
+127: ROG GL703VD-GC028T
+128: 15-bs018nq (i3-6006U/4GB/500GB/FHD/No
+129: IdeaPad 320-17IKB
+130: Latitude 5490
+131: Portege Z30-C-16L
+132: Alienware 17
+133: Vivobook X541UV-DM1217T
+134: K756UX-T4340T (i5-7200U/8GB/500GB
+135: ZBook 15u
+136: Pro P2540UA-XO0198T
+137: 15-rb013nv (E2-9000e/4GB/500GB/W10)
+138: Vostro 5468
+139: Aspire R7
+140: X555QG-DM242T (A10-9620P/4GB/1TB
+141: ROG G703VI-E5062T
+142: Nitro AN515-51
+143: VivoBook Pro
+144: F756UX-T4201D (i7-7500U/8GB/128GB
+145: Yoga 910-13IKB
+146: 15-bs015dx (i5-7200U/8GB/1TB/W10)
+147: Rog G701VIK-BA060T
+148: ROG G752VSK-GC493T
+149: X505BP-BR019T (A9-9420/4GB/1TB/Radeon
+150: Vostro 5370
+151: 15-BW094nd (A6-9220/8GB/128GB/W10)
+152: Envy 17-U275cl
+153: GT73EVR 7RE
+154: Yoga 720-15IKB
+155: Vostro 3568
+156: V330-15IKB (i7-8550U/8GB/256GB/FHD/W10)
+157: ThinkPad X1
+158: IdeaPad 320-17ISK
+159: Ideapad 320-15IKBN
+160: SP315-51 (i7-7500U/12GB/1TB/FHD/W10)
+161: Thinkpad T570
+162: Chromebook C910-C2ST
+163: FX753VD-GC071T (i7-7700HQ/8GB/1TB/GeForce
+164: 17-BS037cl (i3-6006U/8GB/1TB/W10)
+165: V330-15IKB (i5-8250U/8GB/256GB/FHD/W10)
+166: Aspire A715-71G
+167: Precision 7720
+168: IdeaPad 310-15ABR
+169: ZenBook UX530UQ-PRO
+170: VivoBook S14
+171: Rog GL702VS-GC095T
+172: GL553VE-FY082T (i7-7700HQ/8GB/1TB
+173: IdeaPad 320-15IAP
+174: EliteBook x360
+175: IdeaPad 720S-13IKB
+176: GE63VR 7RF
+177: ES1-523-84K7 (A8-7410/8GB/256GB/FHD/W10)
+178: VivoBook Flip
+179: ThinkPad 13
+180: ProBook 640
+181: TravelMate B
+182: Elitebook 840
+183: ZenBook UX410UA-GV183T
+184: Aspire E5-575
+185: Elitebook 820
+186: GL72M 7REX
+187: UX510UX-CN269T (i7-7500U/8GB/256GB
+188: V310-15ISK (i3-6006U/4GB/1TB/FHD/W10)
+189: FX553VD-FY647T (i7-7700HQ/8GB/256GB/GeForce
+190: Elitebook 850
+191: X541NA (N3350/4GB/1TB/Linux)
+192: Inspiron 3552
+193: IdeaPad 320-15ABR
+194: Stream 14-AX001nv
+195: GP72MVR 7RFX
+196: Zbook 15
+197: Tecra A50-C-21G
+198: Latitude 7480
+199: Zenbook UX410UA-GV027T
+200: 15-AY023na (N3710/8GB/2TB/W10)
+201: Elitebook 1040
+202: IdeaPad 110-17ACL
+203: 15-bw003nv (A9-Series-9420/4GB/256GB/FHD/W10)
+204: Yoga 11e
+205: VivoBook E403NA
+206: Omen 17-w212nv
+207: V310-15ISK (i3-6006U/4GB/128GB/FHD/No
+208: ROG Strix
+209: IdeaPad 720S-14IKB
+210: Zenbook Flip
+211: Thinkpad X1
+212: Ideapad 510S-13IKB
+213: Precision 3510
+214: Precision 5520
+215: Rog GL753VD-GC042T
+216: Rog GL753VE-GC070T
+217: Leopard GP72M
+218: 15-BW004nv (A9-9420/4GB/256GB/Radeon
+219: ThinkPad E580
+220: ThinkPad L470
+221: Precision M5520
+222: FX753VD-GC461T (i7-7700HQ/16GB/1TB
+223: GE73VR 7RF
+224: Zenbook 3
+225: Portege Z30-C-16P
+226: Lenovo IdeaPad
+227: ThinkPad P51
+228: Thinkpad T470p
+229: 15-BS028nv (i3-6006U/4GB/1TB/Radeon
+230: Latitude 3380
+231: EliteBook 1040
+232: LapBook 12.3
+233: ProBook 650
+234: X542UQ-DM117 (i3-7100U/8GB/1TB/GeForce
+235: Latitude 5480
+236: Omen 17-w207nv
+237: FlexBook Edge
+238: Chromebook 3
+239: Thinkpad 13
+240: IdeaPad 320s-14IKB
+241: Thinkpad P51
+242: 15-ra044nv (N3060/4GB/500GB/W10)
+243: Pixelbook (Core
+244: ThinkPad T470s
+245: ThinkPad X270
+246: Omen 15-AX205na
+247: Aspire ES1-572
+248: Precision 3520
+249: GV62 7RD-1686NL
+250: 15-bs024nv (i5-7200U/8GB/128GB/W10)
+251: ThinkPad T470
+252: Inspiron 3168
+253: 17-BS092ND (i3-6006U/8GB/256GB/W10)
+254: Pro P2540UA-AB51
+255: IdeaPad 510s-14IKB
+256: X541NA-PD1003Y (N4200/4GB/500GB/W10)
+257: Omen 17-an006nv
+258: Thinkpad T460s
+259: Latitude 7390
+260: Latitude E5470
+261: Portege X30-D-10J
+262: Lapbook 15,6
+263: ThinkPad E570
+264: Thinkpad X270
+265: Zenbook UX390UA
+266: Thinkpad E570
+267: Portege X30-D-10L
+268: Rog G752VL-UH71T
+269: Thinkpad X260
+270: Ideapad 520-15IKBR
+271: ThinkPad L570
+272: VivoBook E201NA
+273: 15-BS026nv (i5-7200U/8GB/256GB/Radeon
+274: IdeaPad 320-14IAP
+275: Chromebook N23
+276: ZenBook UX510UX-CN211T
+277: Aspire A515-51G-59QF
+278: Envy 13-AB002nv
+279: Vostro 5568
+280: VivoBook E12
+281: 15-bs190od (i5-8250U/4GB/1TB/W10)
+282: ROG Zephyrus
+283: Probook 450
+284: FX753VE-GC155T (i7-7700HQ/16GB/1TB
+285: Spectre X360
+286: Latitude 5580
+287: Zenbook UX510UW-FI095T
+288: SmartBook Edge
+289: Omen 15-ce006nv
+290: Thinkpad E470
+291: Envy 13-AB020nr
+292: VivoBook X540YA-XX519T
+293: ThinkPad E470
+294: V310-15ISK (i5-6200U/4GB/1TB/FHD/No
+295: ThinkPad T570
+296: 17-X047na (i3-6006U/8GB/1TB/W10)
+297: A541NA-GO342 (N3350/4GB/500GB/Linux)
+298: SmartBook 130
+299: 15-bw007nv (A10-9620P/6GB/128GB/Radeon
+300: Spin SP111-31
+301: V330-15IKB (i3-7130U/4GB/128GB/FHD/W10)
+302: EliteBook 1030
+303: Thinkpad P71
+304: FX553VD-DM627T (i5-7300HQ/8GB/1TB
+305: Lifebook A557
+306: ZBook 17
+307: 14-am079na (N3710/8GB/2TB/W10)
+308: 15-cd005nv (A9-9420/6GB/256GB/Radeon
+309: V330-15IKB (i5-8250U/4GB/500GB/FHD/W10)
+310: SmartBook 141
+311: Tecra X40-D-10H
+312: IdeaPad Y910-17ISK
+313: GT73VR Titan
+314: Chromebook 11
+315: GT80S 6QE
+316: Omen 17-AN010nv
+317: Ideapad 320-15IKBR
+318: TP501UA-CJ131T (i5-7200U/8GB/1TB/W10)
+319: Inspiron 3179
+320: Notebook Odyssey
+321: V320-17ISK (i3-6006U/4GB/500GB/FHD/No
+322: IdeaPad 110-15ISK
+323: Latitude 5289
+324: EliteBook 850
+325: Aspire 1
+326: Laptop MSI
+327: GS63VR 7RF
+328: Tecra Z50-C-144
+329: IdeaPad 310-15IKB
+330: Swift SF114-31-P5HY
+331: Inspiron 7559
+332: FX753VD-GC007T (i7-7700HQ/8GB/1TB
+333: GT62VR 7RE
+334: CB5-132T-C9KK (N3160/4GB/32GB/Chrome
+335: LifeBook A557
+336: SmartBook 140
+337: Q304UA-BHI5T11 (i5-7200U/6GB/1TB/FHD/W10)
+338: ZenBook 3
+339: V330-15IKB (i5-8250U/4GB/256GB/FHD/W10)
+340: Ideapad 320-15ISK
+341: X541NA-GO414T (N3350/8GB/1TB/W10)
+342: IdeaPad 100S-14IBR
+343: 17-AK091ND (A9-9420/8GB/1TB/W10)
+344: ROG GL553VE-FY022
+345: Extensa EX2540
+346: Portege Z30-C-16J
+347: ROG G701VI
+348: A715-71G-59DH (i5-7300HQ/8GB/1TB/GeForce
+349: GL62M 7REX
+350: Tecra A50-D-11M
+351: IdeaPad Y700-15ISK
+352: Latitude E7470
+353: Ideapad 320-15IAP
+354: 15-ay047nv (i3-6006U/6GB/1TB/Radeon
+355: GP72VR Leopard
+356: Latitude 3580
+357: 15-bs012nv (i7-7500U/8GB/1TB/Radeon
+358: Tecra Z50-D-10E
+359: V310-15ISK (i5-7200U/8GB/1TB
+360: Yoga 720-13IKB
+361: Pavilion X360
+362: GP62 7RDX
+363: Chromebook X360
+364: Gram 15Z975
+365: Aspire VX5-591G
+366: GV62M 7RD
+367: L502NA-GO052T (N3350/4GB/128GB/W10)
+368: Alienware 15
+369: 17-bs000nv I3
+370: Yoga 730
+371: 17-Y002nv (A10-9600P/6GB/2TB/Radeon
+372: V110-15ISK (3855U/4GB/500GB/W10)
+373: Chromebook 14
+374: IdeaPad 520s-14IKB
+375: TravelMate B117-M
+376: Chromebook Flip
+377: Portege Z30T-C-133
+378: 15-bs011nv (i7-7500U/4GB/500GB/Radeon
+379: V310-15IKB (i5-7200U/4GB/1TB/FHD/W10)
+380: V310-15ISK (i3-6006U/4GB/500GB/No
+381: ThinkPad P51s
+382: Thinkpad T460p
+383: 17-ak002nv (A10-9620P/6GB/2TB/Radeon
+384: 110-15ACL (A6-7310/4GB/500GB/W10)
+385: Smartbook 142
+386: V310-15IKB (i5-7200U/4GB/1TB/No
+387: Inspiron 5378
+388: 15-BW037na (A9-9420/4GB/1TB/Radeon
+389: Predator 17
+390: 15-BW091ND (A9-9420/6GB/1TB
+391: Extensa EX2540-58KR
+392: V310-15IKB (i7-7500U/4GB/1TB/FHD/W10)
+393: ZBook 15
+394: Inspiron 7560
+395: Tecra X40-D-10G
+396: Flex 5
+397: Thinkpad P51s
+398: Notebook 9
+399: Zbook 17
+400: N23 (N3060/4GB/128GB/W10)
+401: X550VX-XX015D (i5-6300HQ/4GB/1TB/GeForce
+402: Thinkpad T460
+403: Pro P2540UA-XO0192R
+404: Yoga 900-13ISK
+405: 15-cb003na (i5-7300HQ/8GB/1TB
+406: Latitude 7280
+407: Zenbook UX330UA-AH5Q
+408: TravelMate P238-M
+409: X751NV-TY001 (N4200/4GB/1TB/GeForce
+410: Tecra A40-C-1E5
+411: EliteBook 820
+412: Q524UQ-BHI7T15 (i7-7500U/12GB/2TB/GeForce
+413: Thinkpad P50
+414: Vivobook Max
+415: Rog G752VS-BA171T
+416: Tecra Z40-C-161
+417: IdeaPad 110-15IBR
+418: GS43VR 7RE
+419: GL62M (i5-7300HQ/8GB/1TB
+420: Predator G9-793
+421: FX502VM-DM560T (i7-7700HQ/8GB/1TB
+422: K146 (N3350/4GB/32GB/W10)
+423: Yoga 510-15IKB
+424: R417NA-RS01 (N3350/4GB/32GB/W10)
+425: Pro P2540UA-XS51
+426: Latitude 3180
+427: 15-ba043na (A12-9700P/8GB/2TB/W10)
+428: Omen 17-an012dx
+429: Thinkpad T470s
+430: Blade Stealth
+431: Latitude 3480
+432: V110-15ISK (i3-6006U/4GB/500GB/W10)
+433: Tecra X40-D-10Z
+434: GL62M 7RD
+435: Rog GL702VS-BA023T
+436: N42-20 Chromebook
+437: R558UA-DM966T (i5-7200U/8GB/128GB/FHD/W10)
+438: Rog GL702VM-GC017T
+439: ZenBook UX310UQ-GL026T
+440: Rog GL502VM-DS74
+441: Inspiron 5767
+442: ThinkPad T470p
+443: K556UR-DM621T (i7-7500U/8GB/256GB/GeForce
+444: X541NA (N4200/4GB/1TB/W10)
+445: Inspiron 5368
+446: Portege X30-D-10X
+447: Portégé Z30-C-188
+448: TMX349-G2-M-50FS (i5-7200U/8GB/256GB/FHD/W10)
+449: Tecra A50-D-11D
+450: X541NA-GO121 (N4200/4GB/1TB/Linux)
+451: Pavilion x360
+452: VivoBook L402NA
+453: IdeaPad 510-15ISK
+454: Rog GL753VD-GC082T
+455: Chromebook C731-C78G
+456: Probook 640
+457: Envy x360
+458: GS73VR Stealth
+459: Portege X30-D-10V
+460: G701VO-IH74K (i7-6820HK/32GB/2x
+461: Gram 15Z970
+462: Chromebook CB5-571-C1DZ
+463: Gram 14Z970
+464: Elitebook Folio
+465: IdeaPad 510-15IKB
+466: GE72VR 6RF
+467: Envy 13-AB077cl
+468: Tecra Z50-C-140
+469: Probook 650
+470: Tecra Z40-C-12X
+471: GP62M Leopard
+472: Omen 17-W006na
+473: X751SV-TY001T (N3710/4GB/1TB/GeForce
+474: TravelMate P259-G2
+475: Tecra A50-C-1ZV
+476: Yoga 700-11ISK
+477: IdeaPad Y700-15ACZ
+478: Insprion 5767
+479: ZBook Studio
+480: Portege Z30-C-1CW
+481: ProBook x360
+482: Chromebook C738T-C2EJ
+483: Portege Z30-C-16Z
+484: Aspire F5-573G-510L
+485: Portege X20W-D-10V
+486: Tecra A40-C-1DF
+487: ThinkPad T460
+488: Q534UX-BHI7T19 (i7-7500U/16GB/2TB
+489: 15-bs053od (i7-7500U/6GB/1TB/W10)
+490: Rog GL753VE-DS74
+491: Inspiron 7579
+492: Portege Z30-C-1CV
+493: LifeBook A556
+494: Tecra A40-C-1KF
+495: 15-bs005nv (i3-6006U/4GB/1TB
+496: V110-15IAP (N3350/4GB/128GB/No
+497: ThinkPad T560
+498: ZenBook UX310UA-FB485T
+499: Spectre 13-V111dx
+500: Aspire ES1-533
+501: Rog GL553VE-DS74
+502: Nitro 5
+503: ENVY -
+504: Portege Z30-C-16H
+505: Portege A30-C-1CZ
+506: ThinkPad P70
+507: Tecra Z40-C-12Z
+508: Inspiron 5568
+509: Portégé Z30-C-16K
+510: Spectre 13-V100nv
+511: Latitude E5570
+512: Tecra Z40-C-136
+513: Yoga 500-15ISK
+514: V142 (X5-Z8350/2GB/32GB/W10)
+515: Tecra A50-C-218
+516: Thinkpad L560
+517: GT72S Dominator
+518: IdeaPad Y900-17ISK
+519: Chromebook C202SA
+520: Noteb Pav
+521: Inspiron 5578
+522: 250 G5
+523: Aspire ES1-523
+524: Inspiron 7378
+525: GT62VR 6RD
+526: Rog G752VL-GC088D
+527: GS63VR 6RF
+528: ROG G701VO
+529: Latitude 3570
+530: IdeaPad 300-17ISK
+531: Ideapad 700-15ISK
+532: GT72VR Dominator
+533: V110-15ISK (i5-6200U/4GB/500GB/W10)
+534: Yoga 900S-12ISK
+535: Chromebook 13
+536: Rog GL702VM-GC354T
+537: Aspire F5-573G
+538: GS70 Stealth
+539: G752VY-GC162T (i7-6700HQ/16GB/1TB
+540: Latitude E5270
+541: Chromebook 15
+542: GE72 Apache
+543: 15-bw011nv (A6-9220/4GB/1TB/FHD/W10)
+544: Rog GL552VW-CN470T
+545: Vostro 3559
+546: V110-15ISK (i3-6006U/4GB/128GB/W10)
+547: Spectre Pro
+548: Portege X30-D-10K
+549: Rog GL752VW-T4308T
+550: V131 (X5-Z8350/4GB/32GB/FHD/W10)
+551: Omen -
+552: 15-bs078cl (i7-7500U/8GB/2TB/W10)
+553: ThinkPad P40
+554: L403NA-GA013TS (N3350/4GB/32GB/W10)
+555: IdeaPad 500-15ISK
+556: GP62M 7RDX
+557: V110-15ISK (i3-6006U/4GB/1TB/No
+558: 15-BA015wm (E2-7110/4GB/500GB/W10)
+559: B51-80 (i5-6200U/8GB/1TB/Radeon
+560: 15-bw002nv (A6-9220/4GB/256GB/Radeon
+561: GP72M 7REX
+562: ThinkPad T460s
+563: B51-80 (i5-6200U/8GB/1008GB/Radeon
+564: GS40 Phantom
+565: Pavilion 15-cb003nv
+566: IdeaPad 310-15ISK
+567: 250 G4
+568: 320-15ISK (i3-6006U/4GB/1TB/GeForce
+569: Stream 14-AX000nv
+570: PL60 7RD
+571: X553SA-XX021T (N3050/4GB/500GB/W10)
+572: V110-15ISK (i5-6200U/4GB/500GB/No
+573: UX410UA-GV097T (i3-7100U/4GB/256GB/FHD/W10)
+574: B51-80 (i7-6500U/4GB/1008GB/FHD/W7)
+575: GS60 Ghost
+576: Pavilion 15-BC000nv
+577: Rog GL552VW-DM201T
+578: Chromebook Plus
+579: Pavilion Power
+580: V110-15ISK (i3-6006U/4GB/1TB/Radeon
+581: Rog G752VY-GC229T
+582: GS73VR 7RF
+583: FX502VM-DM105T (i7-6700HQ/8GB/1TB/GeForce
+584: 15-bs025nv (i5-7200U/8GB/256GB/W10)
+585: Aspire E5-774G
+586: FX502VM-AS73 (i7-7700HQ/16GB/1TB
+587: C740-C9QX (3205U/2GB/32GB/Chrome
+588: E5 774G
+589: SP714-51 (i7-7Y75/8GB/256GB/FHD/W10)
+590: Thinkpad T560
+591: GP62MVR 6RF
+592: 15-bw009nv (A12-9720P/6GB/1TB/Radeon
+593: Latitude E7270
+594: X540SA-RBPDN09 (N3710/4GB/1TB/W10)
+595: GL62M 7RDX
+596: GE72VR Apache
+597: 15-bs023nv (i3-6006U/4GB/1TB/FHD/W10)
+598: GL62 6QF
+599: ZenBook UX310UA-WB71
+600: Inspiron 7779
+601: Rog GL553VE-FY052T
+602: Rog GL502VS
+603: V510-15IKB (i5-7200U/8GB/256GB/FHD/No
+604: ThinkPad L460
+605: X541NA-GO020T (N3350/4GB/1TB/W10)
+606: Rog G752VT-GC073T
+607: B51-80 (i7-6500U/8GB/1008GB/Radeon
+608: GE62 Apache
+609: Yoga 500-14IBD
+610: ZenBook UX305CA-UBM1
+611: Aspire ES1-531
+612: Pavilion 15-AW003nv
+613: Stream 11-Y000na
+614: X556UJ-XO044T (i7-6500U/4GB/500GB/GeForce
+615: Yoga 500-14ISK
+616: 15-AC110nv (i7-6500U/6GB/1TB/Radeon
+617: X553SA-XX031T (N3050/4GB/500GB/W10)
+TypeName: ['Ultrabook' 'Notebook' 'Netbook' 'Gaming' '2 in 1 Convertible'
+ 'Workstation']
+0: Ultrabook
+1: Notebook
+2: Netbook
+3: Gaming
+4: 2 in 1 Convertible
+5: Workstation
+OS: ['macOS' 'No OS' 'Windows 10' 'Mac OS X' 'Linux' 'Android' 'Windows 10 S'
+ 'Chrome OS' 'Windows 7']
+0: macOS
+1: No OS
+2: Windows 10
+3: Mac OS X
+4: Linux
+5: Android
+6: Windows 10 S
+7: Chrome OS
+8: Windows 7
+Screen: ['Standard' 'Full HD' 'Quad HD+' '4K Ultra HD']
+0: Standard
+1: Full HD
+2: Quad HD+
+3: 4K Ultra HD
+Touchscreen: ['No' 'Yes']
+0: No
+1: Yes
+IPSpanel: ['Yes' 'No']
+0: Yes
+1: No
+RetinaDisplay: ['Yes' 'No']
+0: Yes
+1: No
+CPU_company: ['Intel' 'AMD' 'Samsung']
+0: Intel
+1: AMD
+2: Samsung
+CPU_model: ['Core i5' 'Core i5 7200U' 'Core i7' 'A9-Series 9420' 'Core i7 8550U'
+ 'Core i5 8250U' 'Core i3 6006U' 'Core M m3' 'Core i7 7500U'
+ 'Core i3 7100U' 'Atom x5-Z8350' 'Core i5 7300HQ' 'E-Series E2-9000e'
+ 'Core i7 8650U' 'Atom x5-Z8300' 'E-Series E2-6110' 'A6-Series 9220'
+ 'Celeron Dual Core N3350' 'Core i3 7130U' 'Core i7 7700HQ' 'Ryzen 1700'
+ 'Pentium Quad Core N4200' 'Atom x5-Z8550' 'Celeron Dual Core N3060'
+ 'FX 9830P' 'Core i7 7560U' 'E-Series 6110' 'Core i5 6200U' 'Core M 6Y75'
+ 'Core i5 7500U' 'Core i7 6920HQ' 'Core i5 7Y54' 'Core i7 7820HK'
+ 'Xeon E3-1505M V6' 'Core i7 6500U' 'E-Series 9000e'
+ 'A10-Series A10-9620P' 'A6-Series A6-9220' 'Core i7 6600U'
+ 'Celeron Dual Core 3205U' 'Core i7 7820HQ' 'A10-Series 9600P'
+ 'Core i7 7600U' 'A8-Series 7410' 'Celeron Dual Core 3855U'
+ 'Pentium Quad Core N3710' 'A12-Series 9720P' 'Core i5 7300U'
+ 'Celeron Quad Core N3450' 'Core i5 6440HQ' 'Core i7 6820HQ' 'Ryzen 1600'
+ 'Core i7 7Y75' 'Core i5 7440HQ' 'Core i7 7660U' 'Core M m3-7Y30'
+ 'Core i5 7Y57' 'Core i7 6700HQ' 'Core i3 6100U' 'A10-Series 9620P'
+ 'E-Series 7110' 'A9-Series A9-9420' 'Core i7 6820HK' 'Core M 7Y30'
+ 'Xeon E3-1535M v6' 'Celeron Quad Core N3160' 'Core i5 6300U'
+ 'E-Series E2-9000' 'Celeron Dual Core N3050' 'Core M M3-6Y30'
+ 'Core i5 6300HQ' 'A6-Series 7310' 'Atom Z8350' 'Xeon E3-1535M v5'
+ 'Core i5 6260U' 'Pentium Dual Core N4200' 'Celeron Quad Core N3710'
+ 'Core M' 'A12-Series 9700P' 'Pentium Dual Core 4405U' 'A4-Series 7210'
+ 'Core i7 6560U' 'Core M m7-6Y75' 'FX 8800P' 'Core M M7-6Y75'
+ 'Atom X5-Z8350' 'Pentium Dual Core 4405Y' 'Pentium Quad Core N3700'
+ 'Core M 6Y54' 'Cortex A72&A53' 'E-Series 9000' 'Core M 6Y30'
+ 'A9-Series 9410']
+0: Core i5
+1: Core i5 7200U
+2: Core i7
+3: A9-Series 9420
+4: Core i7 8550U
+5: Core i5 8250U
+6: Core i3 6006U
+7: Core M m3
+8: Core i7 7500U
+9: Core i3 7100U
+10: Atom x5-Z8350
+11: Core i5 7300HQ
+12: E-Series E2-9000e
+13: Core i7 8650U
+14: Atom x5-Z8300
+15: E-Series E2-6110
+16: A6-Series 9220
+17: Celeron Dual Core N3350
+18: Core i3 7130U
+19: Core i7 7700HQ
+20: Ryzen 1700
+21: Pentium Quad Core N4200
+22: Atom x5-Z8550
+23: Celeron Dual Core N3060
+24: FX 9830P
+25: Core i7 7560U
+26: E-Series 6110
+27: Core i5 6200U
+28: Core M 6Y75
+29: Core i5 7500U
+30: Core i7 6920HQ
+31: Core i5 7Y54
+32: Core i7 7820HK
+33: Xeon E3-1505M V6
+34: Core i7 6500U
+35: E-Series 9000e
+36: A10-Series A10-9620P
+37: A6-Series A6-9220
+38: Core i7 6600U
+39: Celeron Dual Core 3205U
+40: Core i7 7820HQ
+41: A10-Series 9600P
+42: Core i7 7600U
+43: A8-Series 7410
+44: Celeron Dual Core 3855U
+45: Pentium Quad Core N3710
+46: A12-Series 9720P
+47: Core i5 7300U
+48: Celeron Quad Core N3450
+49: Core i5 6440HQ
+50: Core i7 6820HQ
+51: Ryzen 1600
+52: Core i7 7Y75
+53: Core i5 7440HQ
+54: Core i7 7660U
+55: Core M m3-7Y30
+56: Core i5 7Y57
+57: Core i7 6700HQ
+58: Core i3 6100U
+59: A10-Series 9620P
+60: E-Series 7110
+61: A9-Series A9-9420
+62: Core i7 6820HK
+63: Core M 7Y30
+64: Xeon E3-1535M v6
+65: Celeron Quad Core N3160
+66: Core i5 6300U
+67: E-Series E2-9000
+68: Celeron Dual Core N3050
+69: Core M M3-6Y30
+70: Core i5 6300HQ
+71: A6-Series 7310
+72: Atom Z8350
+73: Xeon E3-1535M v5
+74: Core i5 6260U
+75: Pentium Dual Core N4200
+76: Celeron Quad Core N3710
+77: Core M
+78: A12-Series 9700P
+79: Pentium Dual Core 4405U
+80: A4-Series 7210
+81: Core i7 6560U
+82: Core M m7-6Y75
+83: FX 8800P
+84: Core M M7-6Y75
+85: Atom X5-Z8350
+86: Pentium Dual Core 4405Y
+87: Pentium Quad Core N3700
+88: Core M 6Y54
+89: Cortex A72&A53
+90: E-Series 9000
+91: Core M 6Y30
+92: A9-Series 9410
+PrimaryStorageType: ['SSD' 'Flash Storage' 'HDD' 'Hybrid']
+0: SSD
+1: Flash Storage
+2: HDD
+3: Hybrid
+SecondaryStorageType: ['No' 'HDD' 'SSD' 'Hybrid']
+0: No
+1: HDD
+2: SSD
+3: Hybrid
+GPU_company: ['Intel' 'AMD' 'Nvidia' 'ARM']
+0: Intel
+1: AMD
+2: Nvidia
+3: ARM
+GPU_model: ['Iris Plus Graphics 640' 'HD Graphics 6000' 'HD Graphics 620'
+ 'Radeon Pro 455' 'Iris Plus Graphics 650' 'Radeon R5' 'Iris Pro Graphics'
+ 'GeForce MX150' 'UHD Graphics 620' 'HD Graphics 520' 'Radeon Pro 555'
+ 'Radeon R5 M430' 'HD Graphics 615' 'Radeon Pro 560' 'GeForce 940MX'
+ 'HD Graphics 400' 'GeForce GTX 1050' 'Radeon R2' 'Radeon 530'
+ 'GeForce 930MX' 'HD Graphics' 'HD Graphics 500' 'GeForce 930MX '
+ 'GeForce GTX 1060' 'GeForce 150MX' 'Iris Graphics 540' 'Radeon RX 580'
+ 'GeForce 920MX' 'Radeon R4 Graphics' 'Radeon 520' 'GeForce GTX 1070'
+ 'GeForce GTX 1050 Ti' 'GeForce MX130' 'R4 Graphics' 'GeForce GTX 940MX'
+ 'Radeon RX 560' 'GeForce 920M' 'Radeon R7 M445' 'Radeon RX 550'
+ 'GeForce GTX 1050M' 'HD Graphics 515' 'Radeon R5 M420' 'HD Graphics 505'
+ 'GTX 980 SLI' 'R17M-M1-70' 'GeForce GTX 1080' 'Quadro M1200'
+ 'GeForce 920MX ' 'GeForce GTX 950M' 'FirePro W4190M ' 'GeForce GTX 980M'
+ 'Iris Graphics 550' 'GeForce 930M' 'HD Graphics 630' 'Radeon R5 430'
+ 'GeForce GTX 940M' 'HD Graphics 510' 'HD Graphics 405' 'Radeon RX 540'
+ 'GeForce GT 940MX' 'FirePro W5130M' 'Quadro M2200M' 'Radeon R4'
+ 'Quadro M620' 'Radeon R7 M460' 'HD Graphics 530' 'GeForce GTX 965M'
+ 'GeForce GTX1080' 'GeForce GTX1050 Ti' 'GeForce GTX 960M'
+ 'Radeon R2 Graphics' 'Quadro M620M' 'GeForce GTX 970M'
+ 'GeForce GTX 960<U+039C>' 'Graphics 620' 'GeForce GTX 960'
+ 'Radeon R5 520' 'Radeon R7 M440' 'Radeon R7' 'Quadro M520M'
+ 'Quadro M2200' 'Quadro M2000M' 'HD Graphics 540' 'Quadro M1000M'
+ 'Radeon 540' 'GeForce GTX 1070M' 'GeForce GTX1060' 'HD Graphics 5300'
+ 'Radeon R5 M420X' 'Radeon R7 Graphics' 'GeForce 920' 'GeForce 940M'
+ 'GeForce GTX 930MX' 'Radeon R7 M465' 'Radeon R3' 'GeForce GTX 1050Ti'
+ 'Radeon R7 M365X' 'Radeon R9 M385' 'HD Graphics 620 ' 'Quadro 3000M'
+ 'GeForce GTX 980 ' 'Radeon R5 M330' 'FirePro W4190M' 'FirePro W6150M'
+ 'Radeon R5 M315' 'Quadro M500M' 'Radeon R7 M360' 'Quadro M3000M'
+ 'GeForce 960M' 'Mali T860 MP4']
+0: Iris Plus Graphics 640
+1: HD Graphics 6000
+2: HD Graphics 620
+3: Radeon Pro 455
+4: Iris Plus Graphics 650
+5: Radeon R5
+6: Iris Pro Graphics
+7: GeForce MX150
+8: UHD Graphics 620
+9: HD Graphics 520
+10: Radeon Pro 555
+11: Radeon R5 M430
+12: HD Graphics 615
+13: Radeon Pro 560
+14: GeForce 940MX
+15: HD Graphics 400
+16: GeForce GTX 1050
+17: Radeon R2
+18: Radeon 530
+19: GeForce 930MX
+20: HD Graphics
+21: HD Graphics 500
+22: GeForce 930MX 
+23: GeForce GTX 1060
+24: GeForce 150MX
+25: Iris Graphics 540
+26: Radeon RX 580
+27: GeForce 920MX
+28: Radeon R4 Graphics
+29: Radeon 520
+30: GeForce GTX 1070
+31: GeForce GTX 1050 Ti
+32: GeForce MX130
+33: R4 Graphics
+34: GeForce GTX 940MX
+35: Radeon RX 560
+36: GeForce 920M
+37: Radeon R7 M445
+38: Radeon RX 550
+39: GeForce GTX 1050M
+40: HD Graphics 515
+41: Radeon R5 M420
+42: HD Graphics 505
+43: GTX 980 SLI
+44: R17M-M1-70
+45: GeForce GTX 1080
+46: Quadro M1200
+47: GeForce 920MX 
+48: GeForce GTX 950M
+49: FirePro W4190M 
+50: GeForce GTX 980M
+51: Iris Graphics 550
+52: GeForce 930M
+53: HD Graphics 630
+54: Radeon R5 430
+55: GeForce GTX 940M
+56: HD Graphics 510
+57: HD Graphics 405
+58: Radeon RX 540
+59: GeForce GT 940MX
+60: FirePro W5130M
+61: Quadro M2200M
+62: Radeon R4
+63: Quadro M620
+64: Radeon R7 M460
+65: HD Graphics 530
+66: GeForce GTX 965M
+67: GeForce GTX1080
+68: GeForce GTX1050 Ti
+69: GeForce GTX 960M
+70: Radeon R2 Graphics
+71: Quadro M620M
+72: GeForce GTX 970M
+73: GeForce GTX 960<U+039C>
+74: Graphics 620
+75: GeForce GTX 960
+76: Radeon R5 520
+77: Radeon R7 M440
+78: Radeon R7
+79: Quadro M520M
+80: Quadro M2200
+81: Quadro M2000M
+82: HD Graphics 540
+83: Quadro M1000M
+84: Radeon 540
+85: GeForce GTX 1070M
+86: GeForce GTX1060
+87: HD Graphics 5300
+88: Radeon R5 M420X
+89: Radeon R7 Graphics
+90: GeForce 920
+91: GeForce 940M
+92: GeForce GTX 930MX
+93: Radeon R7 M465
+94: Radeon R3
+95: GeForce GTX 1050Ti
+96: Radeon R7 M365X
+97: Radeon R9 M385
+98: HD Graphics 620 
+99: Quadro 3000M
+100: GeForce GTX 980 
+101: Radeon R5 M330
+102: FirePro W4190M
+103: FirePro W6150M
+104: Radeon R5 M315
+105: Quadro M500M
+106: Radeon R7 M360
+107: Quadro M3000M
+108: GeForce 960M
+109: Mali T860 MP4
